@@ -1,0 +1,72 @@
+{
+  "name": "Jake Simeroth",
+  "current_role": "Mechanical Engineer",
+  "current_employer": "Leidos, Maritime Systems Division",
+  "location": "Seattle, WA 98117",
+  "open_to_relocation": true,
+  "citizenship": "U.S. Citizen",
+  "education": [
+    {
+      "degree": "MS Mechanical Engineering",
+      "institution": "University of Washington",
+      "date": "June 2025"
+    },
+    {
+      "degree": "BS Mechanical Engineering",
+      "institution": "University of Washington",
+      "gpa": 3.7
+    }
+  ],
+  "core_skills": [
+    {"name": "SOLIDWORKS", "weight": 10, "certifications": ["CSWA"], "tags": ["cad", "design"]},
+    {"name": "SOLIDWORKS PDM", "weight": 7, "tags": ["cad", "data-management"]},
+    {"name": "ANSYS FEA", "weight": 10, "subtypes": ["structural", "thermal", "electromagnetic"], "tags": ["simulation", "analysis"]},
+    {"name": "GD&T (ASME Y14.5)", "weight": 9, "tags": ["design", "documentation"]},
+    {"name": "Tolerance Analysis", "weight": 8, "tags": ["design", "analysis"]},
+    {"name": "Design for Manufacturing (DFM)", "weight": 9, "tags": ["design", "manufacturing"]},
+    {"name": "Additive Manufacturing", "weight": 9, "subtypes": ["DMLS", "SLS", "FDM", "resin"], "tags": ["manufacturing"]},
+    {"name": "CNC Machining", "weight": 8, "tags": ["manufacturing"]},
+    {"name": "Laser Cutting", "weight": 7, "tags": ["manufacturing"]},
+    {"name": "Rapid Prototyping", "weight": 8, "tags": ["manufacturing", "design"]},
+    {"name": "Titanium/Exotic Material Design", "weight": 8, "subtypes": ["Grade 2 Ti", "Grade 5 Ti"], "tags": ["materials", "design"]},
+    {"name": "Pressure Vessel Design", "weight": 9, "context": "600 bar, 6000m depth equivalent", "tags": ["design", "structural"]},
+    {"name": "Thermal Management", "weight": 9, "context": "heatsink design", "tags": ["thermal", "design"]},
+    {"name": "Electro-Mechanical Integration", "weight": 8, "subtypes": ["sensors", "actuators", "batteries"], "tags": ["systems", "design"]},
+    {"name": "Python", "weight": 7, "tags": ["software"]},
+    {"name": "MATLAB", "weight": 7, "tags": ["software", "analysis"]},
+    {"name": "Git", "weight": 6, "tags": ["software"]},
+    {"name": "High-Pressure/Vacuum System Design", "weight": 8, "tags": ["design", "systems"]}
+  ],
+  "secondary_skills": [
+    {"name": "Pulsed Power Systems", "weight": 5, "tags": ["electromagnetic", "systems"]},
+    {"name": "Electromagnetic Design", "weight": 5, "context": "coilgun project", "tags": ["electromagnetic", "design"]},
+    {"name": "Plasma Physics Simulation", "weight": 4, "context": "MagLIF/magneto-inertial fusion", "tags": ["simulation", "fusion"]},
+    {"name": "ROS2", "weight": 3, "tags": ["software", "robotics"]},
+    {"name": "Embedded Systems", "weight": 4, "subtypes": ["Arduino", "Raspberry Pi", "ESP32"], "tags": ["electronics", "software"]},
+    {"name": "Docker", "weight": 3, "tags": ["software", "devops"]},
+    {"name": "Linux", "weight": 4, "tags": ["software"]},
+    {"name": "CI/CD", "weight": 3, "tags": ["software", "devops"]},
+    {"name": "3D Printing Farm Management", "weight": 5, "tags": ["manufacturing", "management"]}
+  ],
+  "target_titles": [
+    "Mechanical Engineer",
+    "Hardware Engineer",
+    "Design Engineer",
+    "Systems Engineer",
+    "Test Engineer",
+    "Manufacturing Engineer",
+    "R&D Engineer",
+    "Thermal Engineer",
+    "Structural Engineer",
+    "Commissioning Engineer",
+    "Integration Engineer",
+    "Prototype Engineer"
+  ],
+  "target_sectors": ["fusion", "battery", "semiconductor", "quantum", "clean_energy"],
+  "location_preferences": {
+    "preferred": ["Seattle, WA", "Everett, WA", "Woodinville, WA", "Moses Lake, WA"],
+    "preferred_bonus": 15,
+    "open_to_relocation": true,
+    "relocation_bonus": 0
+  }
+}

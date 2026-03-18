@@ -1,0 +1,124 @@
+{
+  "bullets": [
+    {
+      "id": "sealed-assembly-1",
+      "text": "Designed sealed electro-mechanical assemblies rated to 6000m ocean depth (600 bar external pressure), integrating sensors, actuators, and battery systems within titanium enclosures",
+      "tags": ["structural", "design", "pressure-vessel", "titanium", "systems"],
+      "strength": "primary"
+    },
+    {
+      "id": "fea-titanium-1",
+      "text": "Conducted FEA-driven structural and thermal analysis for titanium enclosures, validating designs against extreme hydrostatic pressure and thermal cycling requirements",
+      "tags": ["simulation", "structural", "thermal", "titanium", "analysis"],
+      "strength": "primary"
+    },
+    {
+      "id": "thermal-heatsink-1",
+      "text": "Designed and optimized custom heatsink assemblies for 250W electronic payloads in sealed enclosures, achieving target junction temperatures through iterative FEA thermal simulation",
+      "tags": ["thermal", "design", "simulation", "electronics"],
+      "strength": "primary"
+    },
+    {
+      "id": "auv-recovery-1",
+      "text": "Engineered AUV recovery mechanism successfully deployed across 80+ field missions, incorporating fail-safe actuation and corrosion-resistant materials for saltwater environments",
+      "tags": ["design", "systems", "field-deployment", "marine"],
+      "strength": "primary"
+    },
+    {
+      "id": "photodiode-test-1",
+      "text": "Developed precision testing mechanism for quad-cell photodiode alignment, enabling repeatable sub-millimeter positioning and automated data acquisition via Python scripting",
+      "tags": ["test", "precision", "optics", "python", "instrumentation"],
+      "strength": "primary"
+    },
+    {
+      "id": "additive-mfg-leadership-1",
+      "text": "Led additive manufacturing initiatives including DMLS titanium production parts and SLS polymer prototypes, reducing lead times by 60% compared to traditional machining workflows",
+      "tags": ["manufacturing", "additive", "titanium", "leadership", "dmls", "sls"],
+      "strength": "primary"
+    },
+    {
+      "id": "maglif-simulation-1",
+      "text": "Developed Python-based simulation framework for MagLIF magneto-inertial fusion concepts, modeling plasma compression dynamics and magnetic field interactions",
+      "tags": ["simulation", "fusion", "python", "plasma", "electromagnetic"],
+      "strength": "secondary"
+    },
+    {
+      "id": "reed-switch-actuation-1",
+      "text": "Designed reed switch actuation system combining solenoid and permanent magnet elements, enabling reliable non-contact switching in sealed pressure housings",
+      "tags": ["electromagnetic", "design", "actuation", "systems"],
+      "strength": "primary"
+    },
+    {
+      "id": "gdt-tolerance-1",
+      "text": "Applied GD&T per ASME Y14.5 across complex multi-part assemblies, performing tolerance stack-up analysis to ensure fit and function under worst-case manufacturing variation",
+      "tags": ["gdt", "tolerance", "design", "documentation", "analysis"],
+      "strength": "primary"
+    },
+    {
+      "id": "dfm-prototyping-1",
+      "text": "Applied DFM principles to transition rapid prototypes into production-ready designs, selecting optimal manufacturing processes (CNC, DMLS, sheet metal) based on cost, volume, and performance requirements",
+      "tags": ["dfm", "manufacturing", "design", "prototyping", "cnc"],
+      "strength": "primary"
+    },
+    {
+      "id": "cnc-machining-1",
+      "text": "Collaborated with CNC machinists to develop manufacturing plans for complex titanium and aluminum components, specifying toolpaths, fixturing strategies, and surface finish requirements",
+      "tags": ["cnc", "manufacturing", "titanium", "collaboration"],
+      "strength": "primary"
+    },
+    {
+      "id": "electromech-integration-1",
+      "text": "Integrated sensor arrays, motor-driven actuators, and lithium battery packs within space-constrained enclosures, coordinating mechanical, electrical, and firmware interfaces across cross-functional teams",
+      "tags": ["systems", "integration", "electronics", "collaboration", "design"],
+      "strength": "primary"
+    },
+    {
+      "id": "python-analysis-1",
+      "text": "Developed Python and MATLAB scripts for automated post-processing of FEA results, sensor calibration data, and test measurements, reducing manual analysis time by 40%",
+      "tags": ["python", "matlab", "analysis", "automation", "software"],
+      "strength": "primary"
+    },
+    {
+      "id": "team-leadership-1",
+      "text": "Managed university prototyping shop operations including 3D printing farm (FDM, SLS, resin), laser cutting, and CNC equipment, training and supervising a team of student technicians",
+      "tags": ["leadership", "management", "manufacturing", "additive", "training"],
+      "strength": "primary"
+    },
+    {
+      "id": "pressure-vessel-test-1",
+      "text": "Developed and executed pressure vessel qualification test procedures, conducting hydrostatic proof testing and leak detection to validate enclosure integrity at rated depth",
+      "tags": ["test", "pressure-vessel", "qualification", "structural"],
+      "strength": "primary"
+    },
+    {
+      "id": "exotic-materials-1",
+      "text": "Selected and procured Grade 2 and Grade 5 titanium alloys for marine applications, evaluating material properties against corrosion resistance, strength-to-weight, and machinability requirements",
+      "tags": ["materials", "titanium", "procurement", "design"],
+      "strength": "primary"
+    },
+    {
+      "id": "vacuum-systems-1",
+      "text": "Applied high-pressure and vacuum-compatible design practices including seal selection (O-ring, face seal), surface finish specification, and leak rate analysis for hermetically sealed systems",
+      "tags": ["vacuum", "pressure-vessel", "sealing", "design", "systems"],
+      "strength": "primary"
+    },
+    {
+      "id": "solidworks-pdm-1",
+      "text": "Maintained engineering documentation and revision control using SOLIDWORKS PDM, managing BOMs, ECOs, and drawing releases across multi-disciplinary project teams",
+      "tags": ["cad", "data-management", "documentation", "collaboration"],
+      "strength": "secondary"
+    },
+    {
+      "id": "pulsed-power-1",
+      "text": "Designed pulsed power delivery systems for electromagnetic coilgun project, sizing capacitor banks, switching circuits, and conductor geometries for peak current requirements",
+      "tags": ["electromagnetic", "pulsed-power", "design", "systems"],
+      "strength": "secondary"
+    },
+    {
+      "id": "rapid-iteration-1",
+      "text": "Led rapid design-build-test iteration cycles, producing functional prototypes within 48-hour turnarounds using in-house additive manufacturing and laser cutting capabilities",
+      "tags": ["prototyping", "additive", "design", "manufacturing", "iteration"],
+      "strength": "primary"
+    }
+  ]
+}

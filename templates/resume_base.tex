@@ -1,0 +1,93 @@
+% resume_base.tex - ATS-Parsable Resume Template
+% Placeholder template for JobScope generation pipeline
+\documentclass[11pt,letterpaper]{article}
+
+% ---- Encoding and Font ----
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% ---- ATS Parsability ----
+\usepackage[pdfgentounicode=1,hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% ---- Layout ----
+\usepackage[letterpaper,top=0.5in,bottom=0.5in,left=0.6in,right=0.6in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\usepackage{parskip}
+
+% ---- Remove page number ----
+\pagestyle{empty}
+
+% ---- Section Formatting ----
+\titleformat{\section}
+  {\large\bfseries\scshape\raggedright}
+  {}{0em}
+  {}
+  [\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{4pt}
+
+% ---- Custom Commands ----
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}
+  \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-1pt}
+  \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+  \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in,label=\textbullet,nosep,topsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+
+% ============================================================
+\begin{document}
+
+% ---- Header ----
+\begin{center}
+  {\LARGE\bfseries Jake Simeroth} \\[4pt]
+  \faPhone\ (555) 000-0000 \quad
+  \faEnvelope\ \href{mailto:placeholder@email.com}{placeholder@email.com} \quad
+  \faLinkedin\ \href{https://linkedin.com/in/placeholder}{linkedin.com/in/placeholder} \quad
+  \faMapMarker*\ Seattle, WA 98117
+\end{center}
+
+% ---- Professional Summary ----
+\section{Professional Summary}
+{{ professional_summary }}
+
+% ---- Technical Skills ----
+\section{Technical Skills}
+{{ skills_section }}
+
+% ---- Experience ----
+\section{Experience}
+\resumeSubheading
+  {Leidos, Maritime Systems Division}{Seattle, WA}
+  {{{ experience_title }}}{{{ experience_dates }}}
+\resumeItemListStart
+  {{ experience_bullets }}
+\resumeItemListEnd
+
+% ---- Education ----
+\section{Education}
+\resumeSubheading
+  {{{ education_school }}}{{{ education_location }}}
+  {{{ education_degree }}}{{{ education_dates }}}
+
+% ---- Projects ----
+\section{Projects}
+{{ projects_section }}
+
+\end{document}

@@ -1,0 +1,71 @@
+% cover_letter_base.tex - ATS-Parsable Cover Letter Template
+% Placeholder template for JobScope generation pipeline
+\documentclass[11pt,letterpaper]{article}
+
+% ---- Encoding and Font ----
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% ---- ATS Parsability ----
+\usepackage[pdfgentounicode=1,hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% ---- Layout ----
+\usepackage[letterpaper,top=0.75in,bottom=0.75in,left=1in,right=1in]{geometry}
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\usepackage{parskip}
+
+% ---- Remove page number ----
+\pagestyle{empty}
+
+% ============================================================
+\begin{document}
+
+% ---- Header (matching resume style) ----
+\begin{center}
+  {\LARGE\bfseries Jake Simeroth} \\[4pt]
+  \faPhone\ (555) 000-0000 \quad
+  \faEnvelope\ \href{mailto:placeholder@email.com}{placeholder@email.com} \quad
+  \faLinkedin\ \href{https://linkedin.com/in/placeholder}{linkedin.com/in/placeholder} \quad
+  \faMapMarker*\ Seattle, WA 98117
+\end{center}
+
+\vspace{12pt}
+
+% ---- Date ----
+\noindent {{ date }}
+
+\vspace{8pt}
+
+% ---- Company Address ----
+\noindent {{ company_address }}
+
+\vspace{8pt}
+
+% ---- Salutation ----
+\noindent Dear {{ hiring_manager }},
+
+\vspace{6pt}
+
+% ---- Body Paragraphs ----
+{{ paragraph_1 }}
+
+{{ paragraph_2 }}
+
+{{ paragraph_3 }}
+
+{{ paragraph_4 }}
+
+\vspace{12pt}
+
+% ---- Closing ----
+\noindent Sincerely,
+
+\vspace{24pt}
+
+\noindent Jake Simeroth
+
+\end{document}
